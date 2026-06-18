@@ -14,29 +14,27 @@ Currently working in the IT field while deepening my knowledge in web developmen
 
 ## 💻 Skills & Technologies
 
-**Programming Languages:**
-- ☕ **Java** (current main focus)
-- 🔤 **C / C++**
-- 🌐 **HTML & CSS**
-- 🔄 Other Web Languages
+**My Tech Stack:**
 
-**Web Development:**
-- Backend with Java
-- Frontend with HTML/CSS
-- Application structure and design
+![Java](https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![C](https://img.shields.io/badge/C-%23A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-%2300599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34C26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033?style=for-the-badge&logo=git&logoColor=white)
 
-**Databases:**
-- 🗄️ **MySQL**
+**Currently Learning:**
 
-**Areas Under Development:**
-- 🔐 **Cybersecurity** (learning)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-%23FF6B6B?style=for-the-badge&logo=shield&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-%234ECDC4?style=for-the-badge&logo=analytics&logoColor=white)
+
+**Areas of Interest:**
+- 🌐 **Web Development** (Backend & Full-Stack)
+- 🔐 **Cybersecurity** (Application security, data protection)
 - 📊 **Data Analysis**
-- Full-Stack Development
-
-**Tools & Platforms:**
-- Git & GitHub
-- Java Development Environments
-- Database Tools
+- 🏗️ **Systems Architecture**
+- 💾 **Databases** (Design, optimization, security)
 
 ---
 
@@ -62,16 +60,6 @@ Currently working in the IT field while deepening my knowledge in web developmen
 - 🌱 Exploring advanced concepts in **Databases**
 - 🔐 Starting my journey in **Cybersecurity**
 - 📈 Preparing larger projects for GitHub publication
-
----
-
-## 🎯 My Interests
-
-- 🌐 **Web Development** (Backend & Full-Stack)
-- 🔐 **Cybersecurity** (Application security, data protection)
-- 📊 **Data Analysis**
-- 🏗️ **Systems Architecture**
-- 💾 **Databases** (Design, optimization, security)
 
 ---
 
