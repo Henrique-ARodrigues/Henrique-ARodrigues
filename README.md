@@ -1,46 +1,46 @@
-# Olá! Sou o Henrique 👋
+# Hi there, I'm Henrique! 👋
 
-Bem-vindo ao meu perfil GitHub! Sou um desenvolvedor apaixonado por tecnologia, focado em **desenvolvimento web** e **cibersegurança**, com sólida formação acadêmica em Tecnologia da Informação.
-
----
-
-## 🎓 Sobre Mim
-
-Graduando em **Bacharelado em Tecnologia da Informação** pela Universidade Federal do Rio Grande do Norte (UFRN), com experiência prática em TI geral. Sou extremamente focado quando inicio um projeto e tenho genuína paixão por desenvolver soluções inovadoras e robustas.
-
-Atualmente trabalho na área de TI enquanto aprofundo meus conhecimentos em desenvolvimento web, arquitetura de banco de dados e estou entrando na área da cibersegurança.
+Welcome to my GitHub profile! I'm a passionate developer focused on **web development** and **cybersecurity**, with a solid academic background in Information Technology.
 
 ---
 
-## 💻 Habilidades & Tecnologias
+## 🎓 About Me
 
-**Linguagens de Programação:**
-- ☕ **Java** (foco principal atual)
+Undergraduate student in **Bachelor of Information Technology** at the Federal University of Rio Grande do Norte (UFRN), with practical experience in general IT. I'm extremely focused when I start a project and have a genuine passion for developing innovative and robust solutions.
+
+Currently working in the IT field while deepening my knowledge in web development, database architecture, and entering the cybersecurity field.
+
+---
+
+## 💻 Skills & Technologies
+
+**Programming Languages:**
+- ☕ **Java** (current main focus)
 - 🔤 **C / C++**
 - 🌐 **HTML & CSS**
-- 🔄 Outras linguagens Web
+- 🔄 Other Web Languages
 
-**Desenvolvimento Web:**
-- Backend com Java
-- Frontend com HTML/CSS
-- Estrutura e design de aplicações web
+**Web Development:**
+- Backend with Java
+- Frontend with HTML/CSS
+- Application structure and design
 
-**Banco de Dados:**
+**Databases:**
 - 🗄️ **MySQL**
 
-**Áreas em Desenvolvimento:**
-- 🔐 **Cibersegurança** (em aprendizado)
-- 📊 **Análise de Dados**
-- Desenvolvimento Full-Stack
+**Areas Under Development:**
+- 🔐 **Cybersecurity** (learning)
+- 📊 **Data Analysis**
+- Full-Stack Development
 
-**Ferramentas & Plataformas:**
+**Tools & Platforms:**
 - Git & GitHub
-- Ambientes de desenvolvimento Java
-- Ferramentas de banco de dados
+- Java Development Environments
+- Database Tools
 
 ---
 
-## 📊 Estatísticas GitHub
+## 📊 GitHub Statistics
 
 ![Henrique's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Henrique-ARodrigues&show_icons=true&theme=dracula)
 
@@ -48,40 +48,40 @@ Atualmente trabalho na área de TI enquanto aprofundo meus conhecimentos em dese
 
 ---
 
-## 📂 Meus Projetos
+## 📂 My Projects
 
-- **[Agenda Pessoal](#)** – Um projeto pessoal que estou melhorando. Aplicação para gerenciamento de tarefas e eventos com banco de dados integrado.
+- **[Personal Agenda](#)** – A personal project I'm continuously improving. An application for managing tasks and events with integrated database.
 
-*Tenho outros projetos robustos em desenvolvimento que em breve estarão aqui no GitHub.*
-
----
-
-## 🎯 O Que Estou Fazendo Agora
-
-- 🔭 Aprofundando conhecimentos em **Java** para desenvolvimento web robusto
-- 🌱 Explorando conceitos avançados de **Banco de Dados**
-- 🔐 Iniciando minha jornada em **Cibersegurança**
-- 📈 Preparando projetos maiores para publicação no GitHub
+*I have other robust projects in development that will soon be here on GitHub.*
 
 ---
 
-## 🎯 Meus Interesses
+## 🎯 What I'm Working On Now
 
-- 🌐 **Desenvolvimento Web** (Backend & Full-Stack)
-- 🔐 **Cibersegurança** (Segurança de aplicações, proteção de dados)
-- 📊 **Análise de Dados**
-- 🏗️ **Arquitetura de Sistemas**
-- 💾 **Banco de Dados** (Design, otimização, segurança)
-
----
-
-## 💬 Curiosidade Sobre Mim
-
-Sou extremamente focado e determinado quando inicio um projeto. Tenho paixão genuína pelo desenvolvimento e uma busca constante por aprender novas tecnologias. Acredito que a combinação de dedicação + curiosidade = soluções incríveis! 🚀
+- 🔭 Deepening my knowledge in **Java** for robust web development
+- 🌱 Exploring advanced concepts in **Databases**
+- 🔐 Starting my journey in **Cybersecurity**
+- 📈 Preparing larger projects for GitHub publication
 
 ---
 
-## 🤝 Conecte-se Comigo
+## 🎯 My Interests
+
+- 🌐 **Web Development** (Backend & Full-Stack)
+- 🔐 **Cybersecurity** (Application security, data protection)
+- 📊 **Data Analysis**
+- 🏗️ **Systems Architecture**
+- 💾 **Databases** (Design, optimization, security)
+
+---
+
+## 💬 Fun Fact About Me
+
+I'm extremely focused and determined when I start a project. I have a genuine passion for development and a constant drive to learn new technologies. I believe that dedication + curiosity = amazing solutions! 🚀
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -93,4 +93,4 @@ Sou extremamente focado e determinado quando inicio um projeto. Tenho paixão ge
 
 ---
 
-**Obrigado por visitar meu perfil! Explore meus repositórios e sinta-se à vontade para entrar em contato.** 💻✨
+**Thanks for visiting my profile! Feel free to explore my repositories and don't hesitate to reach out!** 💻✨
