@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a passionate developer focused on **web develo
 
 ## 🎓 About Me
 
-Undergraduate student in **Bachelor of Information Technology** at the Federal University of Rio Grande do Norte (UFRN), with practical experience in general IT. I'm extremely focused when I start a project and have a genuine passion for developing innovative and robust solutions.
+Undergraduate student in **Bachelor of Information Technology** at the Federal University of Rio Grande do Norte (UFRN), with practical experience in general IT. I'm extremely focused when I start a project and driven by a passion for learning new technologies.
 
 Currently working in the IT field while deepening my knowledge in web development, database architecture, and entering the cybersecurity field.
 
@@ -40,15 +40,24 @@ Currently working in the IT field while deepening my knowledge in web developmen
 
 ## 📊 GitHub Statistics
 
-![Henrique's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Henrique-ARodrigues&show_icons=true&theme=dracula)
+![Henrique's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Henrique-ARodrigues&show_icons=true&theme=dracula&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Henrique-ARodrigues&layout=compact&theme=dracula)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Henrique-ARodrigues&layout=compact&theme=dracula&hide_border=true)
+
+---
+
+## 🏆 Competitive Programming & Coding Challenges
+
+[![Beecrowd Profile](https://img.shields.io/badge/Beecrowd-%236DB33F?style=for-the-badge&logo=coderbyte&logoColor=white)](https://judge.beecrowd.com/en/profile/1267248)
+
+I actively solve programming challenges and algorithmic problems on Beecrowd, continuously improving my problem-solving skills!
 
 ---
 
 ## 📂 My Projects
 
 - **[Personal Agenda](#)** – A personal project I'm continuously improving. An application for managing tasks and events with integrated database.
+- **[Beecrowd Solutions](https://github.com/Henrique-ARodrigues/Beecrowd-C99)** – Collection of solutions to competitive programming problems in C
 
 *I have other robust projects in development that will soon be here on GitHub.*
 
@@ -60,12 +69,13 @@ Currently working in the IT field while deepening my knowledge in web developmen
 - 🌱 Exploring advanced concepts in **Databases**
 - 🔐 Starting my journey in **Cybersecurity**
 - 📈 Preparing larger projects for GitHub publication
+- 🧩 Solving algorithm challenges on **Beecrowd**
 
 ---
 
 ## 💬 Fun Fact About Me
 
-I'm extremely focused and determined when I start a project. I have a genuine passion for development and a constant drive to learn new technologies. I believe that dedication + curiosity = amazing solutions! 🚀
+I'm extremely focused and determined when I start a project. I have a genuine passion for development and a constant drive to learn new technologies. I believe that dedication + curiosity = amazing results!
 
 ---
 
